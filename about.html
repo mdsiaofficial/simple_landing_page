@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Rajashon Food</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+    }
+    body {
+      line-height: 1.6;
+      background: #fafafa;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: #d32f2f;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #ffccbc;
+    }
+
+    /* About Section */
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+      max-width: 1100px;
+      margin: 3rem auto;
+      padding: 0 2rem;
+    }
+    .about img {
+      flex: 1 1 400px;
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .about-text {
+      flex: 1 1 400px;
+    }
+    .about-text h2 {
+      color: #d32f2f;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    .about-text p {
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+    }
+
+    /* Mission & Vision */
+    .mission {
+      text-align: center;
+      padding: 3rem 2rem;
+      background: #fff3f3;
+    }
+    .mission h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #d32f2f;
+    }
+    .mission-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .mission-card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .mission-card:hover {
+      transform: translateY(-6px);
+    }
+
+    /* Team Section */
+    .team {
+      max-width: 1100px;
+      margin: 3rem auto;
+      padding: 0 2rem;
+      text-align: center;
+    }
+    .team h3 {
+      font-size: 2rem;
+      color: #d32f2f;
+      margin-bottom: 2rem;
+    }
+    .team-members {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .member {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .member:hover {
+      transform: translateY(-8px);
+    }
+    .member img {
+      width: 100%;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+    }
+    .member h4 {
+      margin-bottom: 0.5rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #333;
+      color: #fff;
+      padding: 1.5rem;
+      text-align: center;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Rajashon Food</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section class="about">
+    <img src="./imgs/aboutbanner.avif" alt="Restaurant Image">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>At <strong>Rajashon Food</strong>, we believe food is more than just a meal – it’s an experience. Since our founding, we have been dedicated to serving authentic dishes prepared with passion and love.</p>
+      <p>Our chefs blend tradition with creativity to bring you flavors that celebrate our culture and satisfy your cravings.</p>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="mission">
+    <h3>Our Mission & Vision</h3>
+    <div class="mission-cards">
+      <div class="mission-card">
+        <h4>Mission</h4>
+        <p>To serve fresh, high-quality, and authentic food that brings people together and creates lasting memories.</p>
+      </div>
+      <div class="mission-card">
+        <h4>Vision</h4>
+        <p>To be the most loved restaurant brand in Bangladesh, known for excellence in taste and service.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="team">
+    <h3>Meet Our Team</h3>
+    <div class="team-members">
+      <div class="member">
+        <img src="./imgs/avatar.jpg" alt="Chef 1">
+        <h4>Chef Rahman</h4>
+        <p>Head Chef – Expert in Bangladeshi cuisine with 15+ years of experience.</p>
+      </div>
+      <div class="member">
+        <img src="./imgs/avatar.jpg" alt="Chef 2">
+        <h4>Chef Anika</h4>
+        <p>Pastry Chef – Specialist in desserts and fusion sweets.</p>
+      </div>
+      <div class="member">
+        <img src="./imgs/avatar.jpg" alt="Chef 3">
+        <h4>Chef Imran</h4>
+        <p>Grill Master – Brings bold smoky flavors to your table.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>📍 Location: Dhaka, Bangladesh | 📞 +880 1234 567 890</p>
+    <p>&copy; 2025 Rajashon Food. All rights reserved.</p>
+  </footer>
+</body>
+</html>
